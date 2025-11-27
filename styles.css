@@ -1,0 +1,59 @@
+header {    
+    display: block;
+    max-height: 100px;
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+
+
+header h2 {
+    font-size: 28px;
+}
+header h2.eng {
+    font-family: "Tourney", sans-serif;
+    margin-left: 10px;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+header h2.doc {
+    font-family: "Staatliches", sans-serif;
+    margin-left: 130px;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+header img {
+    position: absolute;
+    right: 80px;
+    top: 10px;
+    width: auto;
+}
+
+main {
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+
+main h1 {
+    font-family: "Francois One", sans-serif;
+    margin-left: 10px;
+    font-size: 36px;
+}
+
+main p {
+    margin-left: 10px;
+    font-family: "PT Sans", sans-serif;
+    font-size: 24px;
+}
+
+main p span.large {
+    font-weight: 900;
+}
+
+main p span.grey {
+    font-family: "PT Sans", sans-serif;
+    background-color: grey;
+}
